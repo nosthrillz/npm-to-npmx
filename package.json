@@ -1,0 +1,22 @@
+{
+  "name": "npm-to-npmx",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Plasmo extension that redirects npm pages to npmx.dev",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build",
+    "package": "plasmo package"
+  },
+  "dependencies": {
+    "magic-regexp": "^0.10.0",
+    "plasmo": "^0.90.5"
+  },
+  "manifest": {
+    "manifest_version": 3,
+    "name": "npm-to-npmx",
+    "version": "0.0.1",
+    "description": "Open the current npm page on npmx.dev",
+    "permissions": []
+  }
+}
